@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evernote-to-apple-notes"
+version = "1.0.0"
+description = "Automated migration tool for Evernote .enex exports to Apple Notes"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+evernote-to-apple-notes = "evernote_to_apple_notes.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+include = ["evernote_to_apple_notes*"]

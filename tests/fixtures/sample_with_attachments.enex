@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE en-export SYSTEM "http://xml.evernote.com/pub/evernote-export4.dtd">
+<en-export export-date="20231215T120000Z" application="Evernote" version="10.0">
+  <note>
+    <title>Note With Image</title>
+    <content><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE en-note SYSTEM "http://xml.evernote.com/pub/enml2.dtd">
+<en-note>
+  <p>Here is an image:</p>
+  <en-media hash="098f6bcd4621d373cade4e832627b4f6" type="image/png"/>
+  <p>End of note.</p>
+</en-note>]]></content>
+    <created>20231201T100000Z</created>
+    <resource>
+      <data encoding="base64">dGVzdA==</data>
+      <mime>image/png</mime>
+      <width>100</width>
+      <height>50</height>
+      <resource-attributes>
+        <file-name>test_image.png</file-name>
+      </resource-attributes>
+    </resource>
+  </note>
+</en-export>
