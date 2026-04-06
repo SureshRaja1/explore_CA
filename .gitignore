@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+migration_checkpoint.json
+migration_report.md
+dry_run_output/
+attachments/
